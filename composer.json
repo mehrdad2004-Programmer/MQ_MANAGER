@@ -1,0 +1,19 @@
+{
+    "name": "tanian/mq",
+    "description": "RabbitMQ Manager",
+    "type": "library",
+    "require": {
+        "php-amqplib/php-amqplib": "^3.7"
+    },
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "Tanian\\MQ\\": "./"
+        }
+    },
+    "authors": [
+        {
+            "name": "Mehrdad Kalateh Arabi"
+        }
+    ]
+}
